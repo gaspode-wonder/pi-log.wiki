@@ -1,4 +1,3 @@
-# Pi‑Log Parser Architecture & Failure‑Mode Analysis
 ### Why the parser matters, what went wrong, and how the hardened version fixes it
 
 ## 1. Overview
